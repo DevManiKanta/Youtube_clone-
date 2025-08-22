@@ -1,0 +1,24 @@
+.ReactDrawer{
+   height:500vh;
+   overflow-y: scroll;
+   overflow-x:hidden;
+   position:"absolute";
+   z-index:-2;
+}
+.VedioDisplaying{
+   border-radius:20px;
+}
+::-webkit-scrollbar {
+   width: 8px;
+ }
+ ::-webkit-scrollbar-track {
+   border-radius: 10px;
+ }
+ 
+ ::-webkit-scrollbar-thumb {
+   background: grey;
+   border-radius: 15px;
+ }
+ ::-webkit-scrollbar 
+ {max-height: 10%; 
+   height: 10%;}
